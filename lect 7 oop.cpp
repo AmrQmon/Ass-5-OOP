@@ -6,11 +6,10 @@ private:
 	int lenght, width ;
 public:
 	int area;
-	Rectangle(int L, int W) {
-		lenght = L;
-		width = W;
+		Rectangle(int L, int W) : lenght(L), width(W) {
 		area = lenght * width;
 	}
+
 	void compareArea(Rectangle P) {
 		if (P.area > area) {
 			cout << "Passed object area is the largest\n";
